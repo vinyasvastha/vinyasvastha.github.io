@@ -2,6 +2,24 @@
 
 Every version of the website gets an entry here, a git tag `vX.XXX` and a GitHub release.
 
+## 1.003 — 2026-11-05
+
+New app page: Mandi Online, a crop marketplace for farmers.
+
+### Added
+- **Mandi Online** page (`mandi-online.html`): buy and sell grain and crops directly near you; highlights, features for buyers and sellers, every crop, app screenshots, who benefits, and a "Free for Farmers and Buyers" banner with Join Early Testing.
+- App screenshots in `images/mandi-online/`.
+- Mandi Online link in every page's menu and footer, and a fourth card in Home's **Our Apps**.
+
+### Changed
+- Home: the Science & Technology card now also names Mandi Online, and the Our Apps line reads "Digital tools built by Vinyasvastha Trust for citizens, doctors and farmers." Our Apps now shows its four cards in two rows.
+- The same text is ready for the WordPress site (Home changes and a new Mandi Online page).
+
+### How to test
+1. Open https://vinyasvastha.github.io and check the menu shows Mandi Online.
+2. On Home, check the Our Apps section shows four cards and "Learn more" opens the Mandi Online page.
+3. On the Mandi Online page, scroll through the screenshots and press "Join Early Testing": it should open the Contact page.
+
 ## 1.002 — 2026-10-29
 
 Home page: all three apps named in the Science & Technology card.
