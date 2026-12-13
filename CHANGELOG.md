@@ -2,6 +2,21 @@
 
 Every version of the website gets an entry here, a git tag `vX.XXX` and a GitHub release.
 
+## 1.004 — 2026-12-13
+
+New app page: Bookmark Brain (coming soon), and the Divyangjan Calculator moving to the 2026 guidelines.
+
+### Added
+- **Bookmark Brain** page (`bookmark-brain.html`) with phone and computer screenshots in `images/bookmark-brain/`, menu and footer links, and a fifth card in Home's **Our Apps**.
+
+### Changed
+- Divyangjan Calculator (its page and Home): now says it is being updated to the 2026 assessment guidelines, and that until then calculations follow March 2024. Removed an incorrect 2018 date for the older notification.
+
+### How to test
+1. Open https://vinyasvastha.github.io: the menu shows Bookmark Brain and Home shows five app cards.
+2. Open the Bookmark Brain page: four screenshots load.
+3. Open the Divyangjan Calculator page: it mentions the 2026 update.
+
 ## 1.003 — 2026-11-05
 
 New app page: Mandi Online, a crop marketplace for farmers.

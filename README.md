@@ -9,6 +9,7 @@ Official static website for **Vinyasvastha Trust**, hosted via GitHub Pages at [
 - **OPD Drug Directory (`opd-drug-directory.html`):** A doctor's personal, offline drug and indication notebook, with its sister app OPD Memory.
 - **OPD Clinic Record (`opd-clinic-record.html`):** A simple, offline daily OPD register with Excel sheets and Google Drive backup.
 - **Mandi Online (`mandi-online.html`):** Buy and sell grain and crops directly near you, by district and tehsil, in 10 Indian languages, with app screenshots.
+- **Bookmark Brain (`bookmark-brain.html`):** Coming-soon app: a searchable library for your bookmarks, with screenshots.
 - **Contact Us (`contact.html`):** Office, email and social links, a message form that opens the visitor's email app, and Volunteer and CSR / Partnership sections.
 - **Theme Stylesheet (`style.css`):** Unified modern styling matching the Vinyasvastha color scheme.
 - **Images (`images/`):** App screenshots used on the app pages (also shown on the WordPress site).
