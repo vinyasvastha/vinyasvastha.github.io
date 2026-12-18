@@ -2,6 +2,17 @@
 
 Every version of the website gets an entry here, a git tag `vX.XXX` and a GitHub release.
 
+## 1.007 — 2026-12-18
+
+The website is now a mirror of the Trust's main website, in English and Hindi.
+
+### Changed
+- All pages replaced by the Trust's new site: Home, About, Trustees, Programmes, Our Apps, Bookmark Brain, Gallery, News, Volunteers, Donate and Contact, each in English (`en/`) and Hindi (`hi/`).
+- The old single pages (`about.html`, `contact.html`, the app pages and `style.css`) and the `images/` folder are removed; app details are now on **Our Apps**.
+
+### How to test
+- Open https://vinyasvastha.github.io: it opens the English home page; switch to हिन्दी from the menu.
+
 ## 1.004 — 2026-12-13
 
 New app page: Bookmark Brain (coming soon), and the Divyangjan Calculator moving to the 2026 guidelines.
