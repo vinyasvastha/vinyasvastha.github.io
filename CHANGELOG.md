@@ -2,6 +2,16 @@
 
 Every version of the website gets an entry here, a git tag `vX.XXX` and a GitHub release.
 
+## 1.008 — 2026-12-22
+
+The site's email addresses now use the Trust's own domain.
+
+### Changed
+- Every email link (footer, Contact, Donate, POSH, POCSO, Volunteer) now uses contact@vinyasvastha.org.
+
+### Added
+- Footer line "Found a problem with this website? Write to webmaster@vinyasvastha.org" (English and Hindi).
+
 ## 1.007 — 2026-12-18
 
 The website is now a mirror of the Trust's main website, in English and Hindi.
